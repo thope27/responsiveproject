@@ -1,0 +1,65 @@
+
+
+
+.hero-section {
+    position: relative;
+}
+ 
+.hero-section::before {
+    content: "";
+    background-image: url("../images/pizza-picture.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    opacity:0.50;
+}
+
+
+
+.card {
+    width: 20rem !important;
+    height: 30rem;
+}
+
+.card img {
+    width: 270px;
+    height: 270px;
+    /* margin-top: 20px; */
+}
+
+.ABT img {
+height: 40rem;
+width: 37rem;
+ border-radius: 20px;
+}
+
+
+#exampleInputEmail1 {
+    height: 2.5rem;
+    width: 30rem;
+}
+
+#exampleInputPassword1 {
+    height: 2.5rem;
+    width: 30rem;
+}
+
+#exampleInputMessage1 {
+    width: 30rem;
+    padding-bottom: 6rem;
+}
+
+.foot img {
+    width: 15rem;
+    height: 15rem;
+    border-radius: 120px;
+}
+
+
+
+

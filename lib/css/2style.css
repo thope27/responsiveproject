@@ -1,0 +1,53 @@
+.hero-section {
+    position: relative;
+    margin-top: 5rem !important;
+}
+ 
+.hero-section::before {
+    content: "";
+    background-image: url("../images/background\ sec.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    opacity: 0.65;
+}
+
+.card {
+    width: 20.5rem !important;
+    height: 32rem;
+}
+
+.card img {
+    width: 20.5rem;
+    height: 330px;
+    /* margin-top: 20px; */
+}
+
+#exampleInputName1 {
+   height: 2.5rem;
+    width: 30rem; 
+}
+
+#exampleInputEmail1 {
+    height: 2.5rem;
+    width: 30rem;
+}
+
+.form-select {
+ height: 2.5rem;
+    width: 30rem;
+}
+
+#exampleInputMessage1 {
+    width: 30rem;
+    padding-bottom: 6rem;
+}
+
+.accordion {
+    width: 30rem;
+}
